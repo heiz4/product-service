@@ -1,0 +1,186 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@9.2.0
+2 info using node@v18.19.1
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 3ms
+5 timing config:load:file:/usr/share/nodejs/npm/npmrc Completed in 10ms
+6 timing config:load:builtin Completed in 10ms
+7 timing config:load:cli Completed in 5ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:/home/ubuntu/.cache/typescript/6.0/.npmrc Completed in 0ms
+10 timing config:load:project Completed in 4ms
+11 timing config:load:file:/home/ubuntu/.npmrc Completed in 1ms
+12 timing config:load:user Completed in 2ms
+13 timing config:load:file:/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 3ms
+16 timing config:load Completed in 28ms
+17 timing npm:load:configload Completed in 29ms
+18 timing npm:load:mkdirpcache Completed in 1ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm install @types/express@ts6.0 @types/react@ts6.0
+21 verbose argv "install" "--ignore-scripts" "@types/express@ts6.0" "@types/react@ts6.0" "--save-dev" "--user-agent" "typesInstaller/6.0.3"
+22 timing npm:load:setTitle Completed in 3ms
+23 timing config:load:flatten Completed in 7ms
+24 timing npm:load:display Completed in 10ms
+25 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-04-29T02_49_52_449Z-
+26 verbose logfile /home/ubuntu/.npm/_logs/2026-04-29T02_49_52_449Z-debug-0.log
+27 timing npm:load:logFile Completed in 13ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 58ms
+31 silly logfile done cleaning log files
+32 timing config:load:flatten Completed in 0ms
+33 timing arborist:ctor Completed in 1ms
+34 timing idealTree:init Completed in 33ms
+35 timing arborist:ctor Completed in 1ms
+36 http fetch GET 200 https://registry.npmjs.org/@types%2fexpress 247ms (cache miss)
+37 http fetch GET 200 https://registry.npmjs.org/@types%2freact 317ms (cache miss)
+38 timing idealTree:userRequests Completed in 339ms
+39 silly idealTree buildDeps
+40 silly fetch manifest @types/express@5.0.6
+41 silly fetch manifest @types/react@19.2.14
+42 silly placeDep ROOT @types/express@5.0.6 OK for:  want: 5.0.6
+43 silly placeDep ROOT @types/react@19.2.14 OK for:  want: 19.2.14
+44 silly fetch manifest @types/body-parser@*
+45 silly fetch manifest @types/serve-static@^2
+46 silly fetch manifest @types/express-serve-static-core@^5.0.0
+47 silly fetch manifest csstype@^3.2.2
+48 http fetch GET 200 https://registry.npmjs.org/@types%2fserve-static 72ms (cache miss)
+49 http fetch GET 200 https://registry.npmjs.org/@types%2fbody-parser 109ms (cache miss)
+50 http fetch GET 200 https://registry.npmjs.org/@types%2fexpress-serve-static-core 144ms (cache miss)
+51 http fetch GET 200 https://registry.npmjs.org/csstype 192ms (cache miss)
+52 timing idealTree:#root Completed in 220ms
+53 silly placeDep ROOT @types/body-parser@1.19.6 OK for: @types/express@5.0.6 want: *
+54 silly placeDep ROOT @types/express-serve-static-core@5.1.1 OK for: @types/express@5.0.6 want: ^5.0.0
+55 silly placeDep ROOT @types/serve-static@2.2.0 OK for: @types/express@5.0.6 want: ^2
+56 silly fetch manifest @types/node@*
+57 silly fetch manifest @types/connect@*
+58 silly fetch manifest @types/qs@*
+59 silly fetch manifest @types/send@*
+60 silly fetch manifest @types/range-parser@*
+61 silly fetch manifest @types/http-errors@*
+62 http fetch GET 200 https://registry.npmjs.org/@types%2fconnect 73ms (cache miss)
+63 http fetch GET 200 https://registry.npmjs.org/@types%2fsend 77ms (cache miss)
+64 http fetch GET 200 https://registry.npmjs.org/@types%2fqs 114ms (cache miss)
+65 http fetch GET 200 https://registry.npmjs.org/@types%2frange-parser 121ms (cache miss)
+66 http fetch GET 200 https://registry.npmjs.org/@types%2fhttp-errors 123ms (cache miss)
+67 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 229ms (cache miss)
+68 timing idealTree:node_modules/@types/express Completed in 271ms
+69 silly placeDep ROOT @types/connect@3.4.38 OK for: @types/body-parser@1.19.6 want: *
+70 silly placeDep ROOT @types/node@25.6.0 OK for: @types/body-parser@1.19.6 want: *
+71 silly fetch manifest undici-types@~7.19.0
+72 http fetch GET 200 https://registry.npmjs.org/undici-types 51ms (cache miss)
+73 timing idealTree:node_modules/@types/body-parser Completed in 65ms
+74 timing idealTree:node_modules/@types/connect Completed in 0ms
+75 silly placeDep ROOT @types/qs@6.15.0 OK for: @types/express-serve-static-core@5.1.1 want: *
+76 silly placeDep ROOT @types/range-parser@1.2.7 OK for: @types/express-serve-static-core@5.1.1 want: *
+77 silly placeDep ROOT @types/send@1.2.1 OK for: @types/express-serve-static-core@5.1.1 want: *
+78 timing idealTree:node_modules/@types/express-serve-static-core Completed in 10ms
+79 silly placeDep ROOT undici-types@7.19.2 OK for: @types/node@25.6.0 want: ~7.19.0
+80 timing idealTree:node_modules/@types/node Completed in 2ms
+81 timing idealTree:node_modules/@types/qs Completed in 0ms
+82 timing idealTree:node_modules/@types/range-parser Completed in 0ms
+83 silly placeDep ROOT csstype@3.2.3 OK for: @types/react@19.2.14 want: ^3.2.2
+84 timing idealTree:node_modules/@types/react Completed in 3ms
+85 timing idealTree:node_modules/@types/send Completed in 0ms
+86 silly placeDep ROOT @types/http-errors@2.0.5 OK for: @types/serve-static@2.2.0 want: *
+87 timing idealTree:node_modules/@types/serve-static Completed in 11ms
+88 timing idealTree:node_modules/@types/http-errors Completed in 0ms
+89 timing idealTree:node_modules/csstype Completed in 0ms
+90 timing idealTree:node_modules/undici-types Completed in 0ms
+91 timing idealTree:buildDeps Completed in 586ms
+92 timing idealTree:fixDepFlags Completed in 2ms
+93 timing idealTree Completed in 963ms
+94 timing reify:loadTrees Completed in 964ms
+95 timing reify:diffTrees Completed in 3ms
+96 silly reify moves {}
+97 timing reify:retireShallow Completed in 3ms
+98 timing reify:createSparse Completed in 9ms
+99 timing reify:loadBundles Completed in 0ms
+100 silly audit bulk request {
+100 silly audit   'types-registry': [ '0.1.767' ],
+100 silly audit   '@types/express': [ '5.0.6' ],
+100 silly audit   '@types/react': [ '19.2.14' ],
+100 silly audit   '@types/body-parser': [ '1.19.6' ],
+100 silly audit   '@types/express-serve-static-core': [ '5.1.1' ],
+100 silly audit   '@types/serve-static': [ '2.2.0' ],
+100 silly audit   '@types/connect': [ '3.4.38' ],
+100 silly audit   '@types/node': [ '25.6.0' ],
+100 silly audit   '@types/qs': [ '6.15.0' ],
+100 silly audit   '@types/range-parser': [ '1.2.7' ],
+100 silly audit   '@types/send': [ '1.2.1' ],
+100 silly audit   'undici-types': [ '7.19.2' ],
+100 silly audit   csstype: [ '3.2.3' ],
+100 silly audit   '@types/http-errors': [ '2.0.5' ]
+100 silly audit }
+101 silly tarball no local data for @types/http-errors@https://registry.npmjs.org/@types/http-errors/-/http-errors-2.0.5.tgz. Extracting by manifest.
+102 silly tarball no local data for csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+103 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.19.2.tgz. Extracting by manifest.
+104 silly tarball no local data for @types/send@https://registry.npmjs.org/@types/send/-/send-1.2.1.tgz. Extracting by manifest.
+105 silly tarball no local data for @types/range-parser@https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz. Extracting by manifest.
+106 silly tarball no local data for @types/qs@https://registry.npmjs.org/@types/qs/-/qs-6.15.0.tgz. Extracting by manifest.
+107 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.6.0.tgz. Extracting by manifest.
+108 silly tarball no local data for @types/connect@https://registry.npmjs.org/@types/connect/-/connect-3.4.38.tgz. Extracting by manifest.
+109 silly tarball no local data for @types/serve-static@https://registry.npmjs.org/@types/serve-static/-/serve-static-2.2.0.tgz. Extracting by manifest.
+110 silly tarball no local data for @types/express-serve-static-core@https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-5.1.1.tgz. Extracting by manifest.
+111 silly tarball no local data for @types/body-parser@https://registry.npmjs.org/@types/body-parser/-/body-parser-1.19.6.tgz. Extracting by manifest.
+112 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-19.2.14.tgz. Extracting by manifest.
+113 silly tarball no local data for @types/express@https://registry.npmjs.org/@types/express/-/express-5.0.6.tgz. Extracting by manifest.
+114 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 267ms
+115 timing auditReport:getReport Completed in 274ms
+116 silly audit report {}
+117 timing auditReport:init Completed in 0ms
+118 timing reify:audit Completed in 276ms
+119 http fetch GET 200 https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz 275ms (cache miss)
+120 timing reifyNode:node_modules/@types/range-parser Completed in 377ms
+121 http fetch GET 200 https://registry.npmjs.org/@types/send/-/send-1.2.1.tgz 289ms (cache miss)
+122 timing reifyNode:node_modules/@types/send Completed in 391ms
+123 http fetch GET 200 https://registry.npmjs.org/@types/http-errors/-/http-errors-2.0.5.tgz 295ms (cache miss)
+124 timing reifyNode:node_modules/@types/http-errors Completed in 393ms
+125 http fetch GET 200 https://registry.npmjs.org/@types/qs/-/qs-6.15.0.tgz 307ms (cache miss)
+126 timing reifyNode:node_modules/@types/qs Completed in 412ms
+127 http fetch GET 200 https://registry.npmjs.org/@types/connect/-/connect-3.4.38.tgz 298ms (cache miss)
+128 timing reifyNode:node_modules/@types/connect Completed in 412ms
+129 http fetch GET 200 https://registry.npmjs.org/@types/body-parser/-/body-parser-1.19.6.tgz 287ms (cache miss)
+130 timing reifyNode:node_modules/@types/body-parser Completed in 417ms
+131 http fetch GET 200 https://registry.npmjs.org/@types/express/-/express-5.0.6.tgz 292ms (cache miss)
+132 timing reifyNode:node_modules/@types/express Completed in 427ms
+133 http fetch GET 200 https://registry.npmjs.org/@types/serve-static/-/serve-static-2.2.0.tgz 315ms (cache miss)
+134 timing reifyNode:node_modules/@types/serve-static Completed in 432ms
+135 http fetch GET 200 https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-5.1.1.tgz 329ms (cache miss)
+136 timing reifyNode:node_modules/@types/express-serve-static-core Completed in 457ms
+137 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.19.2.tgz 403ms (cache miss)
+138 timing reifyNode:node_modules/undici-types Completed in 506ms
+139 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-19.2.14.tgz 425ms (cache miss)
+140 timing reifyNode:node_modules/@types/react Completed in 557ms
+141 http fetch GET 200 https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 492ms (cache miss)
+142 timing reifyNode:node_modules/csstype Completed in 593ms
+143 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.6.0.tgz 618ms (cache miss)
+144 timing reifyNode:node_modules/@types/node Completed in 727ms
+145 timing reify:unpack Completed in 730ms
+146 timing reify:unretire Completed in 0ms
+147 timing build:queue Completed in 3ms
+148 timing build:deps Completed in 6ms
+149 timing build Completed in 6ms
+150 timing reify:build Completed in 6ms
+151 timing reify:trash Completed in 0ms
+152 timing reify:save Completed in 18ms
+153 timing reify Completed in 1756ms
+154 silly ADD node_modules/@types/http-errors
+155 silly ADD node_modules/csstype
+156 silly ADD node_modules/undici-types
+157 silly ADD node_modules/@types/send
+158 silly ADD node_modules/@types/range-parser
+159 silly ADD node_modules/@types/qs
+160 silly ADD node_modules/@types/node
+161 silly ADD node_modules/@types/connect
+162 silly ADD node_modules/@types/serve-static
+163 silly ADD node_modules/@types/express-serve-static-core
+164 silly ADD node_modules/@types/body-parser
+165 silly ADD node_modules/@types/react
+166 silly ADD node_modules/@types/express
+167 timing command:install Completed in 1771ms
+168 verbose exit 0
+169 timing npm Completed in 1854ms
+170 info ok

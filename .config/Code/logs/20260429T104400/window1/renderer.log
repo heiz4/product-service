@@ -1,0 +1,12 @@
+2026-04-29 10:44:05.616 [info] Started local extension host with pid 8147.
+2026-04-29 10:44:06.165 [info] Started initializing default profile extensions in extensions installation folder. file:///home/ubuntu/.vscode/extensions
+2026-04-29 10:44:07.645 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/ubuntu/.vscode/extensions
+2026-04-29 10:44:26.083 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-29 10:44:27.670 [info] Auto updating outdated extensions. github.copilot-chat
+2026-04-29 10:44:29.699 [info] [perf] Render performance baseline is 109ms
+2026-04-29 10:50:01.730 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/NjRmZGZmNTktOWI2My00NTRmLWFmYTktODA1MzBkMGI2YmRl. requestInProgress=false, pendingRequests=0
+2026-04-29 10:50:01.734 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/NjRmZGZmNTktOWI2My00NTRmLWFmYTktODA1MzBkMGI2YmRl. requestInProgress=false, pendingRequests=0
+2026-04-29 10:50:09.086 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/N2JmZjQwZjMtMjAyNi00NzI3LThkNjgtYTBmZGFkZjZhMjVl. requestInProgress=false, pendingRequests=0
+2026-04-29 10:50:09.089 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/N2JmZjQwZjMtMjAyNi00NzI3LThkNjgtYTBmZGFkZjZhMjVl. requestInProgress=false, pendingRequests=0
+2026-04-29 10:50:12.130 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/OTcyNWU4OGMtZGUzNy00MDNhLWIyYmQtYTM5NWM3ZGY5MzFm. requestInProgress=false, pendingRequests=0
+2026-04-29 10:50:12.131 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/OTcyNWU4OGMtZGUzNy00MDNhLWIyYmQtYTM5NWM3ZGY5MzFm. requestInProgress=false, pendingRequests=0

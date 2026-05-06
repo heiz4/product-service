@@ -1,0 +1,5 @@
+2026-04-29 11:02:50.778 [info] Started local extension host with pid 4074.
+2026-04-29 11:03:17.257 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-29 11:03:17.290 [warning] Creation of workbench contribution 'workbench.contrib.configurationMigration' took 111ms.
+2026-04-29 11:03:17.294 [warning] Creation of workbench contribution 'workbench.contrib.dynamicWindowConfiguration' took 146ms.
+2026-04-29 11:03:20.110 [info] [perf] Render performance baseline is 97ms

@@ -1,0 +1,1 @@
+{"time_last_update":1778038645,"weights":{"frec":0.7,"rece":0.3},"init_weights":{"frec":0.7,"rece":0.3},"norms":{"rece":{"beta":0.001,"mean":3.364618095217382,"var":0.9860906662872824},"frec":{"beta":0.001,"mean":20825,"var":0.986090636999001}},"score_map":{"Crdf_9h8lCrT":{"frec":0,"rece":-0.0026130031948770494,"final":-0.0007839009584631148}}}

@@ -1,0 +1,93 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@9.2.0
+2 info using node@v18.19.1
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 3ms
+5 timing config:load:file:/usr/share/nodejs/npm/npmrc Completed in 4ms
+6 timing config:load:builtin Completed in 4ms
+7 timing config:load:cli Completed in 3ms
+8 timing config:load:env Completed in 2ms
+9 timing config:load:file:/home/ubuntu/.cache/typescript/6.0/.npmrc Completed in 1ms
+10 timing config:load:project Completed in 4ms
+11 timing config:load:file:/home/ubuntu/.npmrc Completed in 0ms
+12 timing config:load:user Completed in 1ms
+13 timing config:load:file:/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 2ms
+16 timing config:load Completed in 21ms
+17 timing npm:load:configload Completed in 21ms
+18 timing npm:load:mkdirpcache Completed in 1ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm install types-registry@latest
+21 verbose argv "install" "--ignore-scripts" "types-registry@latest"
+22 timing npm:load:setTitle Completed in 4ms
+23 timing config:load:flatten Completed in 7ms
+24 timing npm:load:display Completed in 8ms
+25 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-05-06T02_44_29_191Z-
+26 verbose logfile /home/ubuntu/.npm/_logs/2026-05-06T02_44_29_191Z-debug-0.log
+27 timing npm:load:logFile Completed in 16ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 1ms
+30 timing npm:load Completed in 51ms
+31 silly logfile done cleaning log files
+32 timing config:load:flatten Completed in 1ms
+33 timing arborist:ctor Completed in 2ms
+34 timing idealTree:init Completed in 57ms
+35 timing arborist:ctor Completed in 1ms
+36 http fetch GET 200 https://registry.npmjs.org/types-registry 264ms (cache updated)
+37 timing idealTree:userRequests Completed in 281ms
+38 silly idealTree buildDeps
+39 silly fetch manifest types-registry@0.1.768
+40 silly placeDep ROOT types-registry@0.1.768 REPLACE for:  want: 0.1.768
+41 timing idealTree:#root Completed in 11ms
+42 timing idealTree:node_modules/types-registry Completed in 0ms
+43 timing idealTree:buildDeps Completed in 13ms
+44 timing idealTree:fixDepFlags Completed in 0ms
+45 timing idealTree Completed in 355ms
+46 timing reify:loadTrees Completed in 356ms
+47 timing reify:diffTrees Completed in 4ms
+48 silly reify mark retired [ '/home/ubuntu/.cache/typescript/6.0/node_modules/types-registry' ]
+49 silly reify moves {
+49 silly reify   '/home/ubuntu/.cache/typescript/6.0/node_modules/types-registry': '/home/ubuntu/.cache/typescript/6.0/node_modules/.types-registry-fHLUMCus'
+49 silly reify }
+50 timing reify:retireShallow Completed in 23ms
+51 timing reify:createSparse Completed in 1ms
+52 timing reify:loadBundles Completed in 0ms
+53 silly audit bulk request {
+53 silly audit   '@types/body-parser': [ '1.19.6' ],
+53 silly audit   '@types/connect': [ '3.4.38' ],
+53 silly audit   '@types/express': [ '5.0.6' ],
+53 silly audit   '@types/express-serve-static-core': [ '5.1.1' ],
+53 silly audit   '@types/http-errors': [ '2.0.5' ],
+53 silly audit   '@types/node': [ '25.6.0' ],
+53 silly audit   '@types/qs': [ '6.15.0' ],
+53 silly audit   '@types/range-parser': [ '1.2.7' ],
+53 silly audit   '@types/react': [ '19.2.14' ],
+53 silly audit   '@types/send': [ '1.2.1' ],
+53 silly audit   '@types/serve-static': [ '2.2.0' ],
+53 silly audit   csstype: [ '3.2.3' ],
+53 silly audit   'undici-types': [ '7.19.2' ],
+53 silly audit   'types-registry': [ '0.1.768' ]
+53 silly audit }
+54 silly tarball no local data for types-registry@https://registry.npmjs.org/types-registry/-/types-registry-0.1.768.tgz. Extracting by manifest.
+55 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 236ms
+56 timing auditReport:getReport Completed in 242ms
+57 silly audit report {}
+58 timing auditReport:init Completed in 0ms
+59 timing reify:audit Completed in 244ms
+60 http fetch GET 200 https://registry.npmjs.org/types-registry/-/types-registry-0.1.768.tgz 294ms (cache miss)
+61 timing reifyNode:node_modules/types-registry Completed in 311ms
+62 timing reify:unpack Completed in 311ms
+63 timing reify:unretire Completed in 1ms
+64 timing build:queue Completed in 1ms
+65 timing build:deps Completed in 1ms
+66 timing build Completed in 2ms
+67 timing reify:build Completed in 2ms
+68 timing reify:trash Completed in 19ms
+69 timing reify:save Completed in 18ms
+70 timing reify Completed in 761ms
+71 silly CHANGE node_modules/types-registry
+72 timing command:install Completed in 771ms
+73 verbose exit 0
+74 timing npm Completed in 879ms
+75 info ok

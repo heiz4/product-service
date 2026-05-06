@@ -1,0 +1,5 @@
+2026-05-06 10:41:54.945 [warning] Creation of workbench contribution 'workbench.contrib.chatSetup' took 23ms.
+2026-05-06 10:41:55.049 [warning] Creation of workbench contribution 'workbench.contrib.configurationDefaultOverridesContribution' took 42ms.
+2026-05-06 10:41:57.951 [info] Started local extension host with pid 3421.
+2026-05-06 10:42:13.468 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-06 10:42:15.402 [info] [perf] Render performance baseline is 123ms
