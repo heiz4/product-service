@@ -1,9 +1,8 @@
 <?xml version="1.0"?>
 <application-state>
   <context id="">
-    <application id="org.gnome.Nautilus.desktop" score="5" last-seen="1778035360"/>
-    <application id="code_code.desktop" score="491" last-seen="1778038497"/>
-    <application id="org.gnome.Terminal.desktop" score="358" last-seen="1778038364"/>
-    <application id="firefox_firefox.desktop" score="31" last-seen="1778035977"/>
+    <application id="code_code.desktop" score="1000" last-seen="1779243575"/>
+    <application id="firefox_firefox.desktop" score="25" last-seen="1779242237"/>
+    <application id="org.gnome.Terminal.desktop" score="111" last-seen="1779243648"/>
   </context>
 </application-state>
