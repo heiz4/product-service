@@ -1,1 +1,6 @@
+
 .config/gh/
+node_modules/
+.env
+node_modules/
+snap/
