@@ -1,0 +1,30 @@
+2026-05-13 15:04:27.741 [info] Started local extension host with pid 3111.
+2026-05-13 15:04:39.437 [info] Extension host (LocalProcess pid: 3111) is unresponsive.
+2026-05-13 15:04:40.189 [info] Extension host (LocalProcess pid: 3111) is responsive.
+2026-05-13 15:04:47.717 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-13 15:04:52.129 [info] [perf] Render performance baseline is 209ms
+2026-05-13 15:48:00.483 [error] An unknown error occurred. Please consult the log for more details.
+2026-05-13 15:51:10.427 [error] An unknown error occurred. Please consult the log for more details.
+2026-05-13 16:33:20.067 [error] TreeError [DebugRepl] Tree input not set: Error: TreeError [DebugRepl] Tree input not set
+    at bp._updateChildren (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:861:33763)
+    at bp.updateChildren (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:861:33440)
+    at lIe.value (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3762:39872)
+    at E._deliver (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:405:3150)
+    at E._deliverQueue (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:405:3239)
+    at E.fire (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:405:3574)
+    at jU.setVisible (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1009:3636)
+    at vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1031:17308
+    at Array.map (<anonymous>)
+    at Vc.setVisible (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1031:17299)
+    at n.setVisible (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1177:8008)
+    at uG.showComposite (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1301:136591)
+    at uG.showComposite (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1308:10735)
+    at uG.doOpenComposite (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1301:134666)
+    at uG.openComposite (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1301:134239)
+    at uG.doOpenPaneComposite (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1308:17078)
+    at uG.openPaneComposite (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1308:16645)
+    at _ee.run (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1308:8527)
+    at Kr.runAction (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:411:30834)
+    at Kr.run (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:411:30737)
+    at kLe.onClick (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:849:17488)
+    at HTMLLIElement.<anonymous> (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:849:17175)
